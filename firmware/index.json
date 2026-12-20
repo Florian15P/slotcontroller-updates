@@ -15,6 +15,19 @@
   },
   {
    "dev": "PRO",
+   "disp": 128,
+   "file": "SlotControllerPro_OLED_128x128_V5_1_1.scfw",
+   "fw": "5.1.1",
+   "layout": 2,
+   "pcb": "-",
+   "prod": "OLED",
+   "sec": 1,
+   "sha256": "b3f80fecf7c1d3abec9a9de85a4a555dbbb5a133f99b94e77976895e82024342",
+   "size": 594745,
+   "soc": "ESP32"
+  },
+  {
+   "dev": "PRO",
    "disp": 64,
    "file": "SlotControllerPro_OLED_128x64_V5_1_0.scfw",
    "fw": "5.1.0",
@@ -23,6 +36,19 @@
    "prod": "OLED",
    "sec": 1,
    "sha256": "a3e585d600a0db335506d93e96f6890ce354c3c925f3e0cbae5a823aa48ea233",
+   "size": 594744,
+   "soc": "ESP32"
+  },
+  {
+   "dev": "PRO",
+   "disp": 64,
+   "file": "SlotControllerPro_OLED_128x64_V5_1_1.scfw",
+   "fw": "5.1.1",
+   "layout": 2,
+   "pcb": "-",
+   "prod": "OLED",
+   "sec": 1,
+   "sha256": "f6088652a42bd42f4f9975b97f0dd986b0ce9c9ee3524c912a26f98dc2dd2c11",
    "size": 594744,
    "soc": "ESP32"
   },
@@ -41,6 +67,19 @@
   },
   {
    "dev": "TPRO",
+   "disp": 164,
+   "file": "SlotControllerPro_Touch_1.64_V1_1_1.scfw",
+   "fw": "1.1.1",
+   "layout": 1,
+   "pcb": "V4.xX",
+   "prod": "TOUCH",
+   "sec": 1,
+   "sha256": "005bccf2e5db25bee44639c2a5f58c9037d32df4344dc63ed37b1f751d6824b7",
+   "size": 2102082,
+   "soc": "ESP32S3"
+  },
+  {
+   "dev": "TPRO",
    "disp": 241,
    "file": "SlotControllerPro_Touch_2.41_V1_1_0.scfw",
    "fw": "1.1.0",
@@ -49,6 +88,19 @@
    "prod": "TOUCH",
    "sec": 1,
    "sha256": "d6b3bc391129acef837ee0d5339aab94462506c28e1071dfafe5dfc517f8fe0b",
+   "size": 2954050,
+   "soc": "ESP32S3"
+  },
+  {
+   "dev": "TPRO",
+   "disp": 241,
+   "file": "SlotControllerPro_Touch_2.41_V1_1_1.scfw",
+   "fw": "1.1.1",
+   "layout": 1,
+   "pcb": "V5.xX",
+   "prod": "TOUCH",
+   "sec": 1,
+   "sha256": "657d00db5134ad1d2cda59aa0d3ad515ccbae6cf85bf3117c756e7badbe6479d",
    "size": 2954050,
    "soc": "ESP32S3"
   },
@@ -67,6 +119,19 @@
   },
   {
    "dev": "STD",
+   "disp": 128,
+   "file": "SlotController_OLED_128x128_V5_1_1.scfw",
+   "fw": "5.1.1",
+   "layout": 2,
+   "pcb": "-",
+   "prod": "OLED",
+   "sec": 1,
+   "sha256": "96f52522fa97415a102dc3fff14980e6f51c1421b9d50a25fbc72b39bb41f34d",
+   "size": 594745,
+   "soc": "ESP32"
+  },
+  {
+   "dev": "STD",
    "disp": 64,
    "file": "SlotController_OLED_128x64_V5_1_0.scfw",
    "fw": "5.1.0",
@@ -75,6 +140,19 @@
    "prod": "OLED",
    "sec": 1,
    "sha256": "30a7e99a1a94d087722ae7686a26ff08ed44f8c00331e8d3e6c76c1d8eee3657",
+   "size": 594744,
+   "soc": "ESP32"
+  },
+  {
+   "dev": "STD",
+   "disp": 64,
+   "file": "SlotController_OLED_128x64_V5_1_1.scfw",
+   "fw": "5.1.1",
+   "layout": 2,
+   "pcb": "-",
+   "prod": "OLED",
+   "sec": 1,
+   "sha256": "57565f55feebc25902fadd8871831dfc331ef5f7266e6207dcd7d3f06f7bd840",
    "size": 594744,
    "soc": "ESP32"
   },
@@ -93,6 +171,19 @@
   },
   {
    "dev": "TSTD",
+   "disp": 164,
+   "file": "SlotController_Touch_1.64_V1_1_1.scfw",
+   "fw": "1.1.1",
+   "layout": 1,
+   "pcb": "V4.x",
+   "prod": "TOUCH",
+   "sec": 1,
+   "sha256": "6d3007021d0b127596d5953722f558bc022526dfbd3842a2eb08f8bc7e8edd86",
+   "size": 2102081,
+   "soc": "ESP32S3"
+  },
+  {
+   "dev": "TSTD",
    "disp": 241,
    "file": "SlotController_Touch_2.41_V1_1_0.scfw",
    "fw": "1.1.0",
@@ -101,6 +192,19 @@
    "prod": "TOUCH",
    "sec": 1,
    "sha256": "21c9538738fb98cc181599e74e4a1a5ae740a845ba30646671246a0fcec0ac15",
+   "size": 2954049,
+   "soc": "ESP32S3"
+  },
+  {
+   "dev": "TSTD",
+   "disp": 241,
+   "file": "SlotController_Touch_2.41_V1_1_1.scfw",
+   "fw": "1.1.1",
+   "layout": 1,
+   "pcb": "V5.x",
+   "prod": "TOUCH",
+   "sec": 1,
+   "sha256": "db79f120d53f019a2764e83a7045c9843491a1d4816d2e4cbd7910f08a95837f",
    "size": 2954049,
    "soc": "ESP32S3"
   }
