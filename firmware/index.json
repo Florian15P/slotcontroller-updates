@@ -35,7 +35,7 @@
    "pcb": "-",
    "prod": "OLED",
    "sec": 1,
-   "sha256": "4cff2dd65ce32919494d59610e8d8d7ccbd399fbb6e385ea3cfcc540f5573a5e",
+   "sha256": "ad8f43f479a6a3f4c1d3c818573245f37c28f6a6ee30e966bd1c7feeacde464d",
    "size": 594745,
    "soc": "ESP32"
   },
@@ -74,7 +74,7 @@
    "pcb": "-",
    "prod": "OLED",
    "sec": 1,
-   "sha256": "8a023ec9aabdc5639ca3159100f1c2af04b6f9c7f6c621466ec06e87f01df462",
+   "sha256": "8248ace772ae69af7cbc307111104ae26c2cb057bab8cf3fe0294864828188b7",
    "size": 594744,
    "soc": "ESP32"
   },
@@ -113,7 +113,7 @@
    "pcb": "V4.xX",
    "prod": "TOUCH",
    "sec": 1,
-   "sha256": "0f70ef03570c4bdd2349178d356905b1438cd1f501aa0d61f3e49e68b0a2fdb0",
+   "sha256": "e5c748c32855db0d804cf5f3cd482df0c24d5498ec337dde010996858b868db4",
    "size": 2102082,
    "soc": "ESP32S3"
   },
@@ -152,7 +152,7 @@
    "pcb": "V5.xX",
    "prod": "TOUCH",
    "sec": 1,
-   "sha256": "24d5b985cfd9beb04cd8efad5361f3458ad60ddc8eb7b6884f7c395258e8155d",
+   "sha256": "fe84e49841fee7566174382e8ef4f9e3c1730443c8410143cac458ead6cd3bd0",
    "size": 2954050,
    "soc": "ESP32S3"
   },
@@ -191,7 +191,7 @@
    "pcb": "-",
    "prod": "OLED",
    "sec": 1,
-   "sha256": "5b70cf41d844fbfcd212d84eb36178bbb022a13edbe302e70671ca077815664f",
+   "sha256": "d3540062a14f24c663856a85486ee08664991b83b9c5a59696241a527131b9f8",
    "size": 594745,
    "soc": "ESP32"
   },
@@ -230,7 +230,7 @@
    "pcb": "-",
    "prod": "OLED",
    "sec": 1,
-   "sha256": "123b6a6cc8ec5da80932a273bb445da7d25740c8c78cd9e2c291774307350b49",
+   "sha256": "40779c0181c63e9c7e61084ddd681f4252861f8296a245c47d4b766d9d95d240",
    "size": 594744,
    "soc": "ESP32"
   },
@@ -269,7 +269,7 @@
    "pcb": "V4.x",
    "prod": "TOUCH",
    "sec": 1,
-   "sha256": "f3376feab0c93bfc2a01ecc3f9baa34bfe87f0c8becfb835e1e44c08f257b084",
+   "sha256": "74da5b92fcc0f067a7989df555c83ddff16b5e9109a6ce94115767a1da9e4114",
    "size": 2102081,
    "soc": "ESP32S3"
   },
@@ -308,7 +308,7 @@
    "pcb": "V5.x",
    "prod": "TOUCH",
    "sec": 1,
-   "sha256": "5ed4ff5952e5cbb3c83cb4a764bf5f592492231506be2d324d0e4e9a7737e154",
+   "sha256": "6190f5deedda00a44b51572533e1503de9bbe4c05e6d52f2a99819a0e97c8204",
    "size": 2954049,
    "soc": "ESP32S3"
   }
